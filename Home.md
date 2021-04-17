@@ -1,4 +1,4 @@
-# DragooCho Wiki
+# Dragoo Cho Wiki
 ---
 
 2021년 4월 17일부터 시작한 Wiki 입니다.
